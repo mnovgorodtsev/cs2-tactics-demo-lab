@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# 55 GB of demos, see README "Demos"
+demos/
+
+# demo download scripts, kept local
+scripts/collect/
+
+# LaTeX output and zips for Overleaf
+report/build/
+
+# data built from the demos: python -m mirage build all, python -m mirage.retake_model --features
+data/processed/
+data/features/
